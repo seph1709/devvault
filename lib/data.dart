@@ -180,7 +180,7 @@ class Storage {
       _p.setString('starred_ids', jsonEncode(v.toList()));
 
   static String getFont() => _p.getString('font') ?? 'nunito';
-  static bool   getWatermark() => _p.getBool('watermark') ?? true;
+  static bool   getWatermark() => _p.getBool('watermark') ?? false;
   static Future<void> saveWatermark(bool v) => _p.setBool('watermark', v);
   static Future<void> saveFont(String v) => _p.setString('font', v);
 

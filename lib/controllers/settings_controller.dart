@@ -3,7 +3,7 @@ import '../data.dart';
 
 class SettingsController extends GetxController {
   final fontKey  = 'nunito'.obs;
-  final watermark = true.obs;
+  final watermark = false.obs;
 
   @override
   void onInit() {
